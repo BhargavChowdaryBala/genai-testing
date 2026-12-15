@@ -1,0 +1,15 @@
+Life of an AI test Enginner
+
+
+redTeam - trying to provoke or hizack the AI brain
+BlueTeam -the answer is really correct or not
+purpule Team - combination of red and blue team
+
+
+
+SDLC
+1-Requirements Gathering - Business Analyst(B.A) - Business Requirement Development(BRD),Business Requirement Specification(BRS)
+
+2 - Analysis - SRS
+
+3 - Design - Architecture
