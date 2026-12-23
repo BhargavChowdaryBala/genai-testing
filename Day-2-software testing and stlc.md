@@ -78,7 +78,7 @@ purpule Team - combination of red and blue team
 
 ##### How a bug is born
 
-Error(mistake) -> Defect -> Failure 
+Error(mistake) -> Defect -> Failure
 
 a human slip -> mistake sits in code ->the user sees it
 
@@ -102,9 +102,9 @@ a human slip -> mistake sits in code ->the user sees it
 
 
 
-### Golden Dataset - 
+### Golden Dataset -
 
-providing questions(customer frequently asked questions) and expected answers to test 
+providing questions(customer frequently asked questions) and expected answers to test
 
 
 
@@ -120,15 +120,63 @@ metrics of genai testing are scores and rubits , while for traditional testing i
 
 &#x20;https://academybugs.com
 
-1.social share buttons not works
+https://screenpal.com/
 
-Severity - Low
 
-Issue Type - Functional
+
+Template to determine bug:
+
+Name - social share buttons not works
+
+Severity - The damage that is created to the user
+
+Issue Type - which type of issue is the issue - functional
 
 Frequency - Every Time
 
 Environment - All Browsers
+
+Actions to be performed
+
+Expected Result
+
+Actual Result
+
+
+
+
+
+
+
+Map the STLC for an E-commerce release
+
+
+
+Next week the shop launches "Cash on Delivary" at the checkout
+
+
+
+
+
+1.Valid login 
+
+2.User details or profile
+
+3\.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
